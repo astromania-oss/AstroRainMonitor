@@ -23,11 +23,11 @@ https://www.ebay.com/itm/388868504119
 
 ### ESP32 DevKit V1
 
-https://www.aliexpress.us/item/3256809849008597.html
+https://www.amazon.com/dp/B0718T232Z?ref_=pe_125775000_1044873430_t_fed_asin_title&th=1
 
-### Relé de 5V (Opcional)
+### Placa expansora
 
-https://www.sunfounder.com/products/1channel-dc5v-relay-module
+https://www.aliexpress.us/item/3256806873167924.html?spm=a2g0o.order_list.order_list_main.37.124f1802Z0tamt&gatewayAdapt=glo2usa
 
 ## 🔌 Conexiones
 
